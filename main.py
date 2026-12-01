@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "I missed standup because my smart lock recognised my face but not my 9 a.m. face."
+LINE = "I missed standup: my smart lock knew my face, not my 9 a.m. face."
 
 # Gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1-180 chars,
 # a single sentence, no trailing newline.
