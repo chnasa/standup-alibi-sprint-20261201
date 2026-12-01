@@ -11,9 +11,9 @@ bounty on [make.fun](https://make.fun/).
 
 ## The line
 
-> I missed standup because my smart lock recognised my face but not my 9 a.m. face.
+> I missed standup: my smart lock knew my face, not my 9 a.m. face.
 
-81 characters, one sentence, no trailing newline.
+65 characters, one sentence, no trailing newline.
 
 ## Run
 
